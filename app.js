@@ -5,6 +5,8 @@ app.use(express.json()); // Parse JSON bodies
 let todos = [
   { id: 1, task: 'Learn Node.js', completed: false },
   { id: 2, task: 'Build CRUD API', completed: false },
+  { id: 3, task: 'test API endpoints', completed: true },
+  { id: 4, task: 'write a book', completed: true },
 ];
 
 // GET All – Read
@@ -46,5 +48,5 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: 'Server error!' });
 });
 
-const PORT = 3002;
+const PORT = 5000;
 app.listen(PORT, () => console.log(`Server on port ${PORT}`));
